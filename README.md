@@ -11,7 +11,7 @@ I'm a product manager who builds products by leveraging AI. I work at the inters
 
 **About Me**
 
-- 💼 Product Manager at Handshake
+- 💼 Previously Product Manager at Handshakes Technology and Scoutasia (Singapore)
 - 🧑‍💼 Acting lead PM over a cross-functional squad
 - 🚀 Founder of Lemari Asia, a clothing rental marketplace
 - 📈 [Led product at COMPANY, reaching $8M ARR]
