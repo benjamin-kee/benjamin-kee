@@ -16,7 +16,7 @@ I'm a product manager who builds products by leveraging AI. I work at the inters
 - 🚀 Founder of Lemari Asia, a clothing rental marketplace
 - 📈 [Led product at COMPANY, reaching $8M ARR]
 - 📍 Toronto, Ontario
-- 🔗 [LinkedIn](https://linkedin.com/in/your-handle)
+- 🔗 [LinkedIn]([https://www.linkedin.com/in/benjamin-kee/])
 
 
 **Featured project**
